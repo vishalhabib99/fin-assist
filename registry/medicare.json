@@ -2,6 +2,11 @@
   "domain": "medicare",
   "about": "Medicare Part B standard premium, deductible and where the income-related surcharge (IRMAA) starts, from the CMS fact sheet for each year.",
   "sources": {
+    "cms_2027": {
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "title": "CMS fact sheet: 2027 Medicare Parts A & B premiums and deductibles (shows 2026 for comparison)",
+      "read_on": "2026-12-10"
+    },
     "cms_2026": {
       "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
       "title": "CMS fact sheet: 2026 Medicare Parts A & B premiums and deductibles (shows 2025 for comparison)",
@@ -21,12 +26,14 @@
       "values": {
         "2024": 174.7,
         "2025": 185.0,
-        "2026": 202.9
+        "2026": 202.9,
+        "2027": 209.4
       },
       "source": {
         "2024": "cms_2025",
         "2025": "cms_2025",
-        "2026": "cms_2026"
+        "2026": "cms_2026",
+        "2027": "cms_2027"
       },
       "aliases": [
         "Part B premium"
@@ -47,12 +54,14 @@
       "values": {
         "2024": 240,
         "2025": 257,
-        "2026": 283
+        "2026": 283,
+        "2027": 292
       },
       "source": {
         "2024": "cms_2025",
         "2025": "cms_2025",
-        "2026": "cms_2026"
+        "2026": "cms_2026",
+        "2027": "cms_2027"
       },
       "aliases": [
         "Part B deductible"
@@ -72,11 +81,13 @@
       "unit": "usd",
       "values": {
         "2025": 106000,
-        "2026": 109000
+        "2026": 109000,
+        "2027": 112000
       },
       "source": {
         "2025": "cms_2025",
-        "2026": "cms_2026"
+        "2026": "cms_2026",
+        "2027": "cms_2027"
       },
       "aliases": [
         "IRMAA threshold"
@@ -99,11 +110,13 @@
       "unit": "usd",
       "values": {
         "2025": 212000,
-        "2026": 218000
+        "2026": 218000,
+        "2027": 224000
       },
       "source": {
         "2025": "cms_2025",
-        "2026": "cms_2026"
+        "2026": "cms_2026",
+        "2027": "cms_2027"
       },
       "aliases": [
         "IRMAA threshold"

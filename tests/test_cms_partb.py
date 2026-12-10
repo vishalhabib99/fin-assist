@@ -14,7 +14,7 @@ TRACKED = [fid for fid in REG if fid.startswith("medicare.")]
 
 
 def test_both_fact_sheets_reproduce_the_registry():
-    for year in (2025, 2026):
+    for year in (2025, 2026, 2027):
         got_year, found, before, problems = cms_partb.figures((FIX / f"cms-{year}.txt").read_text())
         assert got_year == year and problems == []
         assert found == {fid: REG[fid]["values"][str(year)] for fid in TRACKED}
